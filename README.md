@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Modern Minimalist Developer Portfolio
 
-## Getting Started
+A high-performance, aesthetically refined developer portfolio built with **Next.js 16 (App Router)**, **TypeScript**, and **Tailwind CSS**. Designed with a professional minimalist philosophy — focusing on clean typography, intentional whitespace, and subtle interactions.
 
-First, run the development server:
+![Portfolio Preview](https://picsum.photos/seed/portfolio-preview/1200/630)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## ✨ key Features
+
+- **CV-Centric Layout**: A structured, single-page professional profile designed for readability and impact.
+- **Professional Minimalist Aesthetic**: A calm, neutral palette with a focus on negative space and elegant typography.
+- **Adaptive Dark Mode**: A premium, zinc-based dark theme that automatically syncs with system preferences.
+- **Fluid Motion**: Staggered entry animations and scroll-triggered reveals powered by **Framer Motion**.
+- **Responsive Architecture**: Mobile-first design that maintains visual integrity across all device sizes.
+- **Content-First Design**: Easy-to-manage data layers for work experience, project showcases, and skill sets.
+
+## 🛠️ Technical Stack
+
+- **Framework**: [Next.js 16 (App Router)](https://nextjs.org/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Components**: [shadcn/ui](https://ui.shadcn.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Theming**: [next-themes](https://github.com/pacocoursey/next-themes)
+
+## 📁 Project Structure
+
+```text
+/app
+  ├── layout.tsx      # Root layout & font configuration
+  ├── page.tsx        # Portfolio entry point
+  └── globals.css     # Design tokens & Tailwind 4 configuration
+/components
+  ├── custom          # Core portfolio modules (Hero, Experience, Projects, etc.)
+  └── ui              # Base shadcn/ui primitives
+/data
+  ├── profile.ts      # Personal metadata & bio
+  ├── experience.ts   # Career timeline data
+  ├── projects.ts     # Portfolio work showcases
+  └── skills.ts       # Categorized skill sets
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Clone & Install**:
+   ```bash
+   git clone <repository-url>
+   cd dev-cv-portfolio
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Run Locally**:
+   ```bash
+   npm run dev
+   ```
 
-## Learn More
+3. **Build for Production**:
+   ```bash
+   npm run build
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Customization
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+All personal content is centralized in the `/data` directory. To personalize this portfolio, simply update the TypeScript files in that folder with your own information.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Designed and engineered with passion for elegant web experiences.*
