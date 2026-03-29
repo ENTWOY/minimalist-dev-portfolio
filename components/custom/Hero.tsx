@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowDown } from "lucide-react";
 import { profile } from "@/data/profile";
 import { Icons } from "./Icons";
@@ -19,7 +20,7 @@ const item = {
   },
 };
 
-/** Full-height hero section with name, role, tagline, social links, and scroll CTA. */
+/** Full-height hero section with avatar, name, role, tagline, and social links. */
 export default function Hero() {
   return (
     <section className="relative flex min-h-screen flex-col items-start justify-center px-6 md:px-12 lg:px-0">
@@ -30,7 +31,20 @@ export default function Hero() {
           animate="show"
           className="flex flex-col gap-6"
         >
-          {/* Subtle eyebrow */}
+          {/* Avatar */}
+          <motion.div variants={item}>
+            <div className="relative size-20 overflow-hidden rounded-full border-2 border-border shadow-sm">
+              <Image
+                src={profile.avatarUrl}
+                alt={profile.name}
+                fill
+                className="object-cover"
+                priority
+              />
+            </div>
+          </motion.div>
+
+          {/* Eyebrow */}
           <motion.p
             variants={item}
             className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground"
@@ -96,7 +110,7 @@ export default function Hero() {
 
             <Link
               href="#experience"
-              className="flex items-center gap-2 text-xs font-medium uppercase tracking-widest text-muted-foreground transition-colors hover:text-foreground"
+              className="text-xs font-medium uppercase tracking-widest text-muted-foreground transition-colors hover:text-foreground"
             >
               View My Work
             </Link>
@@ -114,11 +128,7 @@ export default function Hero() {
             animate={{ y: [0, 6, 0] }}
             transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
           >
-            <ArrowDown
-              size={16}
-              strokeWidth={1.5}
-              className="text-muted-foreground"
-            />
+            <ArrowDown size={16} strokeWidth={1.5} className="text-muted-foreground" />
           </motion.div>
         </motion.div>
       </div>
