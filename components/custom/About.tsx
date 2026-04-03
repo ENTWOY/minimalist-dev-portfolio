@@ -27,8 +27,8 @@ export default function About() {
 
             {/* Decorative quote */}
             <blockquote className="border-l-2 border-border pl-4 text-sm italic leading-relaxed text-muted-foreground/60">
-              "Good code is like good prose — it should be clear, purposeful, and a joy to
-              read."
+              &quot;Good code is like good prose — it should be clear, purposeful, and a joy to
+              read.&quot;
             </blockquote>
           </div>
         </div>
